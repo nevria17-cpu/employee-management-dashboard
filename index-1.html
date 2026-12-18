@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Office<span>Hub.</span></h2>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="#dashboard" class="active">▦ Dashboard</a>
+            <a href="#employees">♙ Employees</a>
+            <a href="#attendance">◷ Attendance</a>
+            <a href="#departments">▤ Departments</a>
+            <a href="#reports">▧ Reports</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Employee Management System</p>
+            <small>Version 1.0</small>
+        </div>
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1 id="dashboard">Dashboard</h1>
+                <p>Welcome back! Here's your office overview.</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">A</div>
+                <div>
+                    <strong>Admin User</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="card blue">
+                <p>Total Employees</p>
+                <h2>120</h2>
+                <small>Registered employees</small>
+            </div>
+
+            <div class="card green">
+                <p>Present Today</p>
+                <h2>98</h2>
+                <small>Employees present</small>
+            </div>
+
+            <div class="card orange">
+                <p>Absent Today</p>
+                <h2>12</h2>
+                <small>Employees absent</small>
+            </div>
+
+            <div class="card purple">
+                <p>Departments</p>
+                <h2>06</h2>
+                <small>Active departments</small>
+            </div>
+
+        </section>
+
+
+        <!-- Employee Table -->
+        <section class="employee-section" id="employees">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Employee Details</h2>
+                    <p>Overview of registered employees</p>
+                </div>
+
+                <span class="total">Total: 5</span>
+            </div>
+
+            <div class="table-container">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Employee ID</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Position</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>EMP001</td>
+                            <td>Rahul Sharma</td>
+                            <td>HR</td>
+                            <td>Manager</td>
+                            <td><span class="present">Present</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>EMP002</td>
+                            <td>Priya Patel</td>
+                            <td>Finance</td>
+                            <td>Accountant</td>
+                            <td><span class="present">Present</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>EMP003</td>
+                            <td>Aman Verma</td>
+                            <td>IT</td>
+                            <td>Developer</td>
+                            <td><span class="absent">Absent</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>EMP004</td>
+                            <td>Neha Singh</td>
+                            <td>Marketing</td>
+                            <td>Executive</td>
+                            <td><span class="present">Present</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>EMP005</td>
+                            <td>Riya Gupta</td>
+                            <td>Sales</td>
+                            <td>Team Leader</td>
+                            <td><span class="leave">On Leave</span></td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- Departments -->
+        <section class="departments" id="departments">
+
+            <h2>Departments</h2>
+
+            <div class="department-grid">
+
+                <div class="department-card">
+                    <h3>Human Resources</h3>
+                    <p>15 Employees</p>
+                </div>
+
+                <div class="department-card">
+                    <h3>Finance</h3>
+                    <p>20 Employees</p>
+                </div>
+
+                <div class="department-card">
+                    <h3>Information Technology</h3>
+                    <p>35 Employees</p>
+                </div>
+
+                <div class="department-card">
+                    <h3>Marketing</h3>
+                    <p>18 Employees</p>
+                </div>
+
+                <div class="department-card">
+                    <h3>Sales</h3>
+                    <p>22 Employees</p>
+                </div>
+
+                <div class="department-card">
+                    <h3>Operations</h3>
+                    <p>10 Employees</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            © 2026 OfficeHub. All Rights Reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
